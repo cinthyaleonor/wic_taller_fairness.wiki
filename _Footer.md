@@ -1,1 +1,1 @@
-Contactto: Cinthya Vergara - civergara@alumnos.uai.cl
+Contacto: Cinthya Vergara - civergara@alumnos.uai.cl
